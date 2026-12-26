@@ -1,0 +1,25 @@
+# MounRiver Studio / GCC build output
+CH32V307VCT/obj/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.lst
+*.map
+*.su
+*.cy
+*.log
+
+# Python helper output
+__pycache__/
+*.pyc
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# DeepSeek Harness session data
+dsh-session-*

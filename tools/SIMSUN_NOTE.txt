@@ -1,0 +1,14 @@
+The glyph bitmaps in CH32V307VCT/User/epd_ui_font.c were generated from the
+SimSun (simsun.ttc) font installed on Windows.
+
+SimSun is a proprietary commercial font. Embedding or redistributing its
+glyph bitmaps may require a font license. The generated data in this project
+is intended for local firmware prototyping.
+
+If you distribute the firmware, either confirm your SimSun licensing or
+regenerate the font from an open-source Songti typeface with:
+
+    python tools/gen_ui_font.py --font <path-to-open-songti.ttf>
+
+The generator accepts any TTF/OTF Pillow can load. Open-source Songti options
+include Noto Serif SC (OFL) and Source Han Serif (OFL).
